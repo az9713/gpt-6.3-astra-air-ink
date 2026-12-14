@@ -1,0 +1,31 @@
+# All drawings, recordings and test images stay local.
+/takes/
+*.log
+*.mp4
+*.webm
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+!docs/air-ink.png
+*.zip
+*.partial
+
+# Downloaded assets and runtime environments
+/.deps/
+/.venv/
+/venv/
+/ocr/
+/ocr-base/
+/web/mediapipe/
+*.onnx
+*.task
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
